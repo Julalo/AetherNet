@@ -1,0 +1,27 @@
+# Rust
+target/
+Cargo.lock
+
+# Node / TypeScript
+node_modules/
+dist/
+*.js.map
+*.d.ts
+
+# Go
+orchestrator/bin/
+*.test
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Env
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db

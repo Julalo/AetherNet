@@ -1,0 +1,24 @@
+{
+  "name": "@aethernet/cli",
+  "version": "0.1.0",
+  "description": "AetherNet terminal dashboard",
+  "bin": {
+    "aethernet": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.tsx",
+    "start": "node dist/index.js",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "ink": "^5.0.0",
+    "react": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^18.2.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.4.0"
+  }
+}

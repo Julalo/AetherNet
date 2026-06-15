@@ -1,0 +1,27 @@
+[package]
+name = "core-wasm"
+version = "0.1.0"
+edition = "2021"
+description = "AetherNet sandboxed WASM execution engine"
+license = "MIT"
+
+[[bin]]
+name = "aethernet-executor"
+path = "src/main.rs"
+
+[lib]
+name = "core_wasm"
+path = "src/lib.rs"
+
+[dependencies]
+wasmtime = { version = "28", features = ["cranelift", "async"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["full"] }
+anyhow = "1"
+thiserror = "2"
+uuid = { version = "1", features = ["v4"] }
+clap = { version = "4", features = ["derive"] }
+
+[dev-dependencies]
+wat = "1"
